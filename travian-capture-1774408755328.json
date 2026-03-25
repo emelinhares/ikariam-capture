@@ -1,0 +1,2305 @@
+[
+  {
+    "capturedAt": 1774408699143,
+    "method": "POST",
+    "query": {
+      "a": "ping",
+      "c": "player",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"player\",\"action\":\"ping\",\"params\":{\"cnt\":3,\"lastGlobalMessageTime\":1774408599.5,\"lastId\":26276,\"c\":\"ywj7jijsjin9SiS6ywjwCxj7jijsjijsjildSii6ywjwCxjwX9\",\"t\":\"eIIpIAOAIEOtfwMIeIIoLIIpIAOAIEOAIIOtfwMIeIIoLIIof1\",\"lc\":1774408682323},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "data": 26276
+      },
+      "serialNo": 3426,
+      "time": 1774408699799
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen",
+    "type": "xhr",
+    "url": "/api/?c=player&a=ping&p2449&t1774408699142"
+  },
+  {
+    "capturedAt": 1774408715176,
+    "method": "POST",
+    "query": {
+      "a": "checkRewardCollectible",
+      "c": "quest",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"quest\",\"action\":\"checkRewardCollectible\",\"params\":{\"questId\":524,\"villageId\":536133621},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "data": true
+      },
+      "serialNo": 3427,
+      "time": 1774408715680
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:questBook/npcId:0/cp:1",
+    "type": "xhr",
+    "url": "/api/?c=quest&a=checkRewardCollectible&p2449&t1774408715175"
+  },
+  {
+    "capturedAt": 1774408716924,
+    "method": "POST",
+    "query": {
+      "a": "checkRewardCollectible",
+      "c": "quest",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"quest\",\"action\":\"checkRewardCollectible\",\"params\":{\"questId\":660,\"villageId\":536133621},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "data": true
+      },
+      "serialNo": 3428,
+      "time": 1774408717418
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:questBook/npcId:0/cp:1",
+    "type": "xhr",
+    "url": "/api/?c=quest&a=checkRewardCollectible&p2449&t1774408716923"
+  },
+  {
+    "capturedAt": 1774408719229,
+    "method": "POST",
+    "query": {
+      "a": "checkRewardCollectible",
+      "c": "quest",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"quest\",\"action\":\"checkRewardCollectible\",\"params\":{\"questId\":524,\"villageId\":536133621},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "data": true
+      },
+      "serialNo": 3429,
+      "time": 1774408719724
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:questBook/npcId:0/cp:1",
+    "type": "xhr",
+    "url": "/api/?c=quest&a=checkRewardCollectible&p2449&t1774408719229"
+  },
+  {
+    "capturedAt": 1774408720354,
+    "method": "POST",
+    "query": {
+      "a": "collectReward",
+      "c": "quest",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"quest\",\"action\":\"collectReward\",\"params\":{\"questId\":524,\"villageId\":536133621},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "cache": [
+        {
+          "data": {
+            "acceptance": 100,
+            "acceptanceProduction": "0.01666",
+            "allowTributeCollection": "1",
+            "availableControlPoints": "0",
+            "belongsToKing": "0",
+            "belongsToKingdom": 0,
+            "celebrationEnd": "0",
+            "celebrationType": "0",
+            "coordinates": {
+              "x": "-11",
+              "y": "-23"
+            },
+            "culturePointProduction": "35",
+            "culturePoints": 197.6812731481252,
+            "estimatedWarehouseLevel": 1,
+            "healingTentCapacity": "0",
+            "isActive": true,
+            "isMainVillage": true,
+            "isTown": false,
+            "name": "xereco",
+            "playerId": "2449",
+            "population": "35",
+            "production": {
+              "1": "54",
+              "2": "61",
+              "3": "54",
+              "4": "26"
+            },
+            "protectionGranted": "0",
+            "realTributePercent": 0.2,
+            "storage": {
+              "1": 957.86111111112,
+              "2": 876.466666666669,
+              "3": 667.66277777778,
+              "4": 927.1677777777445
+            },
+            "storageCapacity": {
+              "1": "1200",
+              "2": "1200",
+              "3": "1200",
+              "4": "1200"
+            },
+            "supplyBuildings": "35",
+            "supplyTroops": "0",
+            "treasureResourceBonus": "0",
+            "treasures": "0",
+            "treasuresUsable": "0",
+            "treasury": {
+              "1": "0",
+              "2": "0",
+              "3": "0",
+              "4": 0
+            },
+            "tribeId": "1",
+            "tributeCollectorPlayerId": 0,
+            "tributeProduction": 32,
+            "tributeProductionDetail": {
+              "1": 10,
+              "2": 12,
+              "3": 10,
+              "4": 0
+            },
+            "tributeProductionWithCrop": 37,
+            "tributeTime": "0",
+            "tributeTreasures": 1,
+            "tributes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "tributesCapacity": "1200",
+            "tributesDisabledReason": "",
+            "tributesRequiredToFetch": 240,
+            "type": "1",
+            "usedControlPoints": "0",
+            "villageId": "536133621"
+          },
+          "name": "Village:536133621"
+        },
+        {
+          "data": {
+            "acceptance": 100,
+            "acceptanceProduction": "0.01666",
+            "allowTributeCollection": "1",
+            "availableControlPoints": "0",
+            "belongsToKing": "0",
+            "belongsToKingdom": 0,
+            "celebrationEnd": "0",
+            "celebrationType": "0",
+            "coordinates": {
+              "x": "-11",
+              "y": "-23"
+            },
+            "culturePointProduction": "35",
+            "culturePoints": 197.6812731481252,
+            "estimatedWarehouseLevel": 1,
+            "healingTentCapacity": "0",
+            "isActive": true,
+            "isMainVillage": true,
+            "isTown": false,
+            "name": "xereco",
+            "playerId": "2449",
+            "population": "35",
+            "production": {
+              "1": "54",
+              "2": "61",
+              "3": "54",
+              "4": "26"
+            },
+            "protectionGranted": "0",
+            "realTributePercent": 0.2,
+            "storage": {
+              "1": 957.86111111112,
+              "2": 876.466666666669,
+              "3": 667.66277777778,
+              "4": 927.1677777777445
+            },
+            "storageCapacity": {
+              "1": "1200",
+              "2": "1200",
+              "3": "1200",
+              "4": "1200"
+            },
+            "supplyBuildings": "35",
+            "supplyTroops": "0",
+            "treasureResourceBonus": "0",
+            "treasures": "0",
+            "treasuresUsable": "0",
+            "treasury": {
+              "1": "0",
+              "2": "0",
+              "3": "0",
+              "4": 0
+            },
+            "tribeId": "1",
+            "tributeCollectorPlayerId": 0,
+            "tributeProduction": 32,
+            "tributeProductionDetail": {
+              "1": 10,
+              "2": 12,
+              "3": 10,
+              "4": 0
+            },
+            "tributeProductionWithCrop": 37,
+            "tributeTime": "0",
+            "tributeTreasures": 1,
+            "tributes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "tributesCapacity": "1200",
+            "tributesDisabledReason": "",
+            "tributesRequiredToFetch": 240,
+            "type": "1",
+            "usedControlPoints": "0",
+            "villageId": "536133621"
+          },
+          "name": "Village:536133621"
+        },
+        {
+          "data": {
+            "cache": [
+              {
+                "data": {
+                  "dialog": -2,
+                  "npcId": "-1",
+                  "questId": 10000,
+                  "questStatus": 3
+                },
+                "name": "QuestGiver:9773"
+              },
+              {
+                "data": {
+                  "dialog": "-1",
+                  "npcId": "0",
+                  "questId": "-1",
+                  "questStatus": "-1"
+                },
+                "name": "QuestGiver:9774"
+              },
+              {
+                "data": {
+                  "dialog": -2,
+                  "npcId": "3",
+                  "questId": 504,
+                  "questStatus": 2
+                },
+                "name": "QuestGiver:9775"
+              },
+              {
+                "data": {
+                  "dialog": -2,
+                  "npcId": "1",
+                  "questId": 601,
+                  "questStatus": 2
+                },
+                "name": "QuestGiver:9776"
+              },
+              {
+                "data": {
+                  "dialog": -2,
+                  "npcId": "9",
+                  "questId": 660,
+                  "questStatus": 4
+                },
+                "name": "QuestGiver:9777"
+              },
+              {
+                "data": {
+                  "dialog": -3,
+                  "npcId": "11",
+                  "questId": -1,
+                  "questStatus": 3
+                },
+                "name": "QuestGiver:9778"
+              }
+            ],
+            "operation": 1
+          },
+          "name": "Collection:QuestGiver:"
+        },
+        {
+          "data": {
+            "cache": [
+              {
+                "data": {
+                  "data": [],
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 703,
+                  "progress": 1,
+                  "questGiver": 1,
+                  "rewards": {
+                    "2": {
+                      "1": 0,
+                      "2": 0,
+                      "3": 0,
+                      "4": 500
+                    }
+                  },
+                  "status": 4
+                },
+                "name": "Quest:703"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 660,
+                  "progress": 0,
+                  "questGiver": 9,
+                  "rewards": {
+                    "2": {
+                      "1": 50,
+                      "2": 50,
+                      "3": 100,
+                      "4": 50
+                    }
+                  },
+                  "status": 4
+                },
+                "name": "Quest:660"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 826,
+                  "progress": 0,
+                  "questGiver": 9,
+                  "rewards": {
+                    "1": 25
+                  },
+                  "status": 4
+                },
+                "name": "Quest:826"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 814,
+                  "progress": 0,
+                  "questGiver": 9,
+                  "rewards": {
+                    "2": {
+                      "1": 120,
+                      "2": 150,
+                      "3": 80,
+                      "4": 140
+                    }
+                  },
+                  "status": 4
+                },
+                "name": "Quest:814"
+              },
+              {
+                "data": {
+                  "data": [],
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 701,
+                  "progress": 1,
+                  "questGiver": 9,
+                  "rewards": {
+                    "2": {
+                      "1": 50,
+                      "2": 50,
+                      "3": 100,
+                      "4": 50
+                    }
+                  },
+                  "status": 4
+                },
+                "name": "Quest:701"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 2,
+                  "finishedSteps": 2,
+                  "id": 827,
+                  "progress": 0,
+                  "questGiver": 9,
+                  "rewards": {
+                    "1": 75
+                  },
+                  "status": 4
+                },
+                "name": "Quest:827"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 1,
+                  "finishedSteps": 1,
+                  "id": 902,
+                  "progress": 0,
+                  "questGiver": 9,
+                  "rewards": {
+                    "2": {
+                      "1": 150,
+                      "2": 150,
+                      "3": 100,
+                      "4": 75
+                    }
+                  },
+                  "status": 4
+                },
+                "name": "Quest:902"
+              },
+              {
+                "data": {
+                  "data": 0,
+                  "finalStep": 1,
+                  "finishedSteps": 0,
+                  "id": 906,
+                  "progress": 0,
+                  "questGiver": 3,
+                  "rewards": {
+                    "1": 65
+                  },
+                  "status": 2
+                },
+                "name": "Quest:906"
+              },
+              {
+                "data": {
+                  "data": [],
+                  "finalStep": 6,
+                  "finishedSteps": 3,
+                  "id": 621,
+                  "progress": 0,
+                  "questGiver": 1,
+                  "rewards": {
+                    "2": {
+                      "1": 260,
+                      "2": 350,
+                      "3": 260,
+                      "4": 70
+                    }
+                  },
+                  "status": 2
+                },
+                "name": "Quest:621"
+              },
+              {
+                "data": {
+                  "data": 3,
+                  "finalStep": 5,
+                  "finishedSteps": 3,
+                  "id": 504,
+                  "progress": 0,
+                  "questGiver": 3,
+                  "rewards": {
+                    "2": {
+                      "1": 550,
+                      "2": 350,
+                      "3": 650,
+                      "4": 0
+                    }
+                  },
+                  "status": 2
+                },
+                "name": "Quest:504"
+              },
+              {
+                "data": {
+                  "data": [],
+                  "finalStep": 1,
+                  "finishedSteps": 0,
+                  "id": 533,
+                  "progress": 0,
+                  "questGiver": 3,
+                  "rewards": {
+                    "2": {
+                      "1": 150,
+                      "2": 100,
+                      "3": 120,
+                      "4": 60
+                    }
+                  },
+                  "status": 2
+                },
+                "name": "Quest:533"
+              },
+              {
+                "data": {
+                  "data": 1,
+                  "finalStep": 1,
+                  "finishedSteps": 0,
+                  "id": 991,
+                  "progress": 546,
+                  "questGiver": 11,
+                  "rewards": [],
+                  "status": 3
+                },
+                "name": "Quest:991"
+              },
+              {
+                "data": {
+                  "data": 2,
+                  "finalStep": 1,
+                  "finishedSteps": 0,
+                  "id": 992,
+                  "progress": 3468,
+                  "questGiver": 11,
+                  "rewards": [],
+                  "status": 3
+                },
+                "name": "Quest:992"
+              }
+            ],
+            "operation": 1
+          },
+          "name": "Collection:Quest:"
+        }
+      ],
+      "ignoreSerial": 2,
+      "response": [],
+      "serialNo": 3435,
+      "time": 1774408720872
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:questBook/npcId:0/cp:1",
+    "type": "xhr",
+    "url": "/api/?c=quest&a=collectReward&p2449&t1774408720354"
+  },
+  {
+    "capturedAt": 1774408721460,
+    "method": "POST",
+    "query": {
+      "a": "checkRewardCollectible",
+      "c": "quest",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"quest\",\"action\":\"checkRewardCollectible\",\"params\":{\"questId\":660,\"villageId\":536133621},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "data": true
+      },
+      "serialNo": 3436,
+      "time": 1774408721953
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:questBook/npcId:0/cp:1",
+    "type": "xhr",
+    "url": "/api/?c=quest&a=checkRewardCollectible&p2449&t1774408721460"
+  },
+  {
+    "capturedAt": 1774408725030,
+    "method": "POST",
+    "query": {
+      "a": "upgrade",
+      "c": "building",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"building\",\"action\":\"upgrade\",\"params\":{\"villageId\":536133621,\"locationId\":23,\"buildingType\":23},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "cache": [
+        {
+          "data": {
+            "canUseInstantConstruction": true,
+            "canUseInstantConstructionOnlyInVillage": true,
+            "freeSlots": {
+              "1": 0,
+              "2": 1,
+              "4": 1
+            },
+            "queues": {
+              "1": [
+                {
+                  "buildingType": "23",
+                  "finished": 1774411665,
+                  "id": 339799,
+                  "isRubble": 0,
+                  "locationId": 23,
+                  "paid": 1,
+                  "queueType": 1,
+                  "timeStart": 1774408725,
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "2": [],
+              "4": [],
+              "5": []
+            },
+            "tribeId": "1",
+            "villageId": "536133621"
+          },
+          "name": "BuildingQueue:536133621"
+        },
+        {
+          "data": {
+            "buildingType": "23",
+            "category": 1,
+            "effect": [
+              460,
+              600,
+              770,
+              1000
+            ],
+            "isMaxLvl": false,
+            "locationId": "23",
+            "lvl": "7",
+            "lvlMax": 10,
+            "lvlNext": 9,
+            "nextUpgradeCosts": {
+              "7": {
+                "1": 225,
+                "2": 280,
+                "3": 170,
+                "4": 55
+              },
+              "8": {
+                "1": 290,
+                "2": 360,
+                "3": 215,
+                "4": 70
+              },
+              "9": {
+                "1": 370,
+                "2": 460,
+                "3": 275,
+                "4": 90
+              },
+              "10": {
+                "1": 470,
+                "2": 590,
+                "3": 355,
+                "4": 120
+              },
+              "11": {
+                "1": 605,
+                "2": 755,
+                "3": 455,
+                "4": 150
+              },
+              "12": {
+                "1": 775,
+                "2": 965,
+                "3": 580,
+                "4": 195
+              },
+              "13": {
+                "1": 990,
+                "2": 1240,
+                "3": 745,
+                "4": 250
+              }
+            },
+            "nextUpgradeTimes": {
+              "7": 2940,
+              "8": 3540,
+              "9": 4080,
+              "10": 4980,
+              "11": 5880,
+              "12": 6900,
+              "13": 7800
+            },
+            "sortOrder": 27,
+            "upgradeCosts": {
+              "1": 290,
+              "2": 360,
+              "3": 215,
+              "4": 70
+            },
+            "upgradeSupplyUsage": 1,
+            "upgradeSupplyUsageSums": {
+              "7": 2,
+              "8": 3,
+              "9": 4,
+              "10": 5,
+              "11": 6,
+              "12": 7,
+              "13": 8
+            },
+            "upgradeTime": 3540,
+            "villageId": "536133621"
+          },
+          "name": "Building:165460"
+        },
+        {
+          "data": {
+            "acceptance": 100,
+            "acceptanceProduction": 0.01666,
+            "allowTributeCollection": "1",
+            "availableControlPoints": "0",
+            "belongsToKing": "0",
+            "belongsToKingdom": 0,
+            "celebrationEnd": "0",
+            "celebrationType": "0",
+            "coordinates": {
+              "x": "-11",
+              "y": "-23"
+            },
+            "culturePointProduction": 35,
+            "culturePoints": 197.68329861109297,
+            "estimatedWarehouseLevel": 1,
+            "healingTentCapacity": "0",
+            "isActive": true,
+            "isMainVillage": true,
+            "isTown": false,
+            "name": "xereco",
+            "playerId": "2449",
+            "population": 36,
+            "production": {
+              "1": 54,
+              "2": 61,
+              "3": 54,
+              "4": 25
+            },
+            "protectionGranted": "0",
+            "realTributePercent": 0.2,
+            "storage": {
+              "1": 732.93611111112,
+              "2": 596.5513888888922,
+              "3": 497.73777777778,
+              "4": 872.2038888888511
+            },
+            "storageCapacity": {
+              "1": "1200",
+              "2": "1200",
+              "3": "1200",
+              "4": "1200"
+            },
+            "supplyBuildings": 36,
+            "supplyTroops": "0",
+            "treasureResourceBonus": "0",
+            "treasures": "0",
+            "treasuresUsable": "0",
+            "treasury": {
+              "1": "0",
+              "2": "0",
+              "3": "0",
+              "4": 0
+            },
+            "tribeId": "1",
+            "tributeCollectorPlayerId": 0,
+            "tributeProduction": 32,
+            "tributeProductionDetail": {
+              "1": 10,
+              "2": 12,
+              "3": 10,
+              "4": 0
+            },
+            "tributeProductionWithCrop": 37,
+            "tributeTime": "0",
+            "tributeTreasures": 1,
+            "tributes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "tributesCapacity": "1200",
+            "tributesDisabledReason": "",
+            "tributesRequiredToFetch": 240,
+            "type": "1",
+            "usedControlPoints": "0",
+            "villageId": "536133621"
+          },
+          "name": "Village:536133621"
+        },
+        {
+          "data": {
+            "cache": [
+              {
+                "data": {
+                  "buildingType": "23",
+                  "category": 1,
+                  "effect": [
+                    460,
+                    600,
+                    770,
+                    1000
+                  ],
+                  "isMaxLvl": false,
+                  "locationId": "23",
+                  "lvl": "7",
+                  "lvlMax": 10,
+                  "lvlNext": 9,
+                  "nextUpgradeCosts": {
+                    "7": {
+                      "1": 225,
+                      "2": 280,
+                      "3": 170,
+                      "4": 55
+                    },
+                    "8": {
+                      "1": 290,
+                      "2": 360,
+                      "3": 215,
+                      "4": 70
+                    },
+                    "9": {
+                      "1": 370,
+                      "2": 460,
+                      "3": 275,
+                      "4": 90
+                    },
+                    "10": {
+                      "1": 470,
+                      "2": 590,
+                      "3": 355,
+                      "4": 120
+                    },
+                    "11": {
+                      "1": 605,
+                      "2": 755,
+                      "3": 455,
+                      "4": 150
+                    },
+                    "12": {
+                      "1": 775,
+                      "2": 965,
+                      "3": 580,
+                      "4": 195
+                    },
+                    "13": {
+                      "1": 990,
+                      "2": 1240,
+                      "3": 745,
+                      "4": 250
+                    }
+                  },
+                  "nextUpgradeTimes": {
+                    "7": 2940,
+                    "8": 3540,
+                    "9": 4080,
+                    "10": 4980,
+                    "11": 5880,
+                    "12": 6900,
+                    "13": 7800
+                  },
+                  "sortOrder": 27,
+                  "upgradeCosts": {
+                    "1": 290,
+                    "2": 360,
+                    "3": 215,
+                    "4": 70
+                  },
+                  "upgradeSupplyUsage": 1,
+                  "upgradeSupplyUsageSums": {
+                    "7": 2,
+                    "8": 3,
+                    "9": 4,
+                    "10": 5,
+                    "11": 6,
+                    "12": 7,
+                    "13": 8
+                  },
+                  "upgradeTime": 3540,
+                  "villageId": "536133621"
+                },
+                "name": "Building:165460"
+              }
+            ],
+            "operation": 5
+          },
+          "name": "Collection:Building:536133621"
+        }
+      ],
+      "ignoreSerial": 4,
+      "response": [],
+      "serialNo": 3438,
+      "time": 1774408725544
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen",
+    "type": "xhr",
+    "url": "/api/?c=building&a=upgrade&p2449&t1774408725029"
+  },
+  {
+    "capturedAt": 1774408729487,
+    "method": "POST",
+    "query": {
+      "a": "useMasterBuilder",
+      "c": "building",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"building\",\"action\":\"useMasterBuilder\",\"params\":{\"villageId\":536133621,\"locationId\":23,\"buildingType\":23,\"reserveResources\":true,\"count\":1},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "cache": [
+        {
+          "data": {
+            "canUseInstantConstruction": true,
+            "canUseInstantConstructionOnlyInVillage": true,
+            "freeSlots": {
+              "1": 0,
+              "2": 1,
+              "4": 0
+            },
+            "queues": {
+              "1": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774411665",
+                  "id": "339799",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": "1",
+                  "queueType": "1",
+                  "timeStart": "1774408725",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "2": [],
+              "4": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774408729",
+                  "id": "339800",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": 1,
+                  "queueType": "4",
+                  "timeStart": "0",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "5": []
+            },
+            "tribeId": "1",
+            "villageId": "536133621"
+          },
+          "name": "BuildingQueue:536133621"
+        },
+        {
+          "data": {
+            "acceptance": 100,
+            "acceptanceProduction": "0.01666",
+            "allowTributeCollection": "1",
+            "availableControlPoints": "0",
+            "belongsToKing": "0",
+            "belongsToKingdom": 0,
+            "celebrationEnd": "0",
+            "celebrationType": "0",
+            "coordinates": {
+              "x": "-11",
+              "y": "-23"
+            },
+            "culturePointProduction": "35",
+            "culturePoints": 197.68491898146038,
+            "estimatedWarehouseLevel": 1,
+            "healingTentCapacity": "0",
+            "isActive": true,
+            "isMainVillage": true,
+            "isTown": false,
+            "name": "xereco",
+            "playerId": "2449",
+            "population": "36",
+            "production": {
+              "1": "54",
+              "2": "61",
+              "3": "54",
+              "4": "25"
+            },
+            "protectionGranted": "0",
+            "realTributePercent": 0.2,
+            "storage": {
+              "1": 442.99611111111994,
+              "2": 236.61916666666775,
+              "3": 282.79777777778,
+              "4": 802.2316666666278
+            },
+            "storageCapacity": {
+              "1": "1200",
+              "2": "1200",
+              "3": "1200",
+              "4": "1200"
+            },
+            "supplyBuildings": "36",
+            "supplyTroops": "0",
+            "treasureResourceBonus": "0",
+            "treasures": "0",
+            "treasuresUsable": "0",
+            "treasury": {
+              "1": "0",
+              "2": "0",
+              "3": "0",
+              "4": 0
+            },
+            "tribeId": "1",
+            "tributeCollectorPlayerId": 0,
+            "tributeProduction": 32,
+            "tributeProductionDetail": {
+              "1": 10,
+              "2": 12,
+              "3": 10,
+              "4": 0
+            },
+            "tributeProductionWithCrop": 37,
+            "tributeTime": "0",
+            "tributeTreasures": 1,
+            "tributes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "tributesCapacity": "1200",
+            "tributesDisabledReason": "",
+            "tributesRequiredToFetch": 240,
+            "type": "1",
+            "usedControlPoints": "0",
+            "villageId": "536133621"
+          },
+          "name": "Village:536133621"
+        },
+        {
+          "data": {
+            "buildingType": "23",
+            "category": 1,
+            "effect": [
+              460,
+              600,
+              770,
+              1000
+            ],
+            "isMaxLvl": false,
+            "locationId": "23",
+            "lvl": "7",
+            "lvlMax": 10,
+            "lvlNext": "9",
+            "nextUpgradeCosts": {
+              "7": {
+                "1": 225,
+                "2": 280,
+                "3": 170,
+                "4": 55
+              },
+              "8": {
+                "1": 290,
+                "2": 360,
+                "3": 215,
+                "4": 70
+              },
+              "9": {
+                "1": 370,
+                "2": 460,
+                "3": 275,
+                "4": 90
+              },
+              "10": {
+                "1": 470,
+                "2": 590,
+                "3": 355,
+                "4": 120
+              },
+              "11": {
+                "1": 605,
+                "2": 755,
+                "3": 455,
+                "4": 150
+              },
+              "12": {
+                "1": 775,
+                "2": 965,
+                "3": 580,
+                "4": 195
+              },
+              "13": {
+                "1": 990,
+                "2": 1240,
+                "3": 745,
+                "4": 250
+              }
+            },
+            "nextUpgradeTimes": {
+              "7": 2940,
+              "8": 3540,
+              "9": 4080,
+              "10": 4980,
+              "11": 5880,
+              "12": 6900,
+              "13": 7800
+            },
+            "sortOrder": 27,
+            "upgradeCosts": {
+              "1": 290,
+              "2": 360,
+              "3": 215,
+              "4": 70
+            },
+            "upgradeSupplyUsage": 1,
+            "upgradeSupplyUsageSums": {
+              "7": 2,
+              "8": 3,
+              "9": 4,
+              "10": 5,
+              "11": 6,
+              "12": 7,
+              "13": 8
+            },
+            "upgradeTime": 3540,
+            "villageId": "536133621"
+          },
+          "name": "Building:165460"
+        },
+        {
+          "data": {
+            "canUseInstantConstruction": true,
+            "canUseInstantConstructionOnlyInVillage": true,
+            "freeSlots": {
+              "1": 0,
+              "2": 1,
+              "4": 0
+            },
+            "queues": {
+              "1": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774411665",
+                  "id": "339799",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": "1",
+                  "queueType": "1",
+                  "timeStart": "1774408725",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "2": [],
+              "4": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774408729",
+                  "id": "339800",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": "1",
+                  "queueType": "4",
+                  "timeStart": "0",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "5": []
+            },
+            "tribeId": "1",
+            "villageId": "536133621"
+          },
+          "name": "BuildingQueue:536133621"
+        }
+      ],
+      "ignoreSerial": 4,
+      "response": [],
+      "serialNo": 3442,
+      "time": 1774408730001
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen",
+    "type": "xhr",
+    "url": "/api/?c=building&a=useMasterBuilder&p2449&t1774408729486"
+  },
+  {
+    "capturedAt": 1774408739493,
+    "method": "POST",
+    "query": {
+      "a": "upgrade",
+      "c": "building",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"building\",\"action\":\"upgrade\",\"params\":{\"villageId\":536133621,\"locationId\":13,\"buildingType\":4},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "cache": [
+        {
+          "data": {
+            "canUseInstantConstruction": true,
+            "canUseInstantConstructionOnlyInVillage": true,
+            "freeSlots": {
+              "1": 0,
+              "2": 0,
+              "4": 0
+            },
+            "queues": {
+              "1": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774411665",
+                  "id": "339799",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": "1",
+                  "queueType": "1",
+                  "timeStart": "1774408725",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "2": [
+                {
+                  "buildingType": "4",
+                  "finished": 1774408759,
+                  "id": 339802,
+                  "isRubble": 0,
+                  "locationId": 13,
+                  "paid": 1,
+                  "queueType": 2,
+                  "timeStart": 1774408739,
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "4": [
+                {
+                  "buildingType": "23",
+                  "finished": "1774408729",
+                  "id": "339800",
+                  "isRubble": "0",
+                  "locationId": "23",
+                  "paid": "1",
+                  "queueType": "4",
+                  "timeStart": "0",
+                  "villageId": "536133621",
+                  "waiting": false
+                }
+              ],
+              "5": []
+            },
+            "tribeId": "1",
+            "villageId": "536133621"
+          },
+          "name": "BuildingQueue:536133621"
+        },
+        {
+          "data": {
+            "buildingType": "4",
+            "category": 3,
+            "effect": [
+              2,
+              5,
+              9,
+              15,
+              22,
+              33,
+              50
+            ],
+            "isMaxLvl": false,
+            "locationId": "13",
+            "lvl": "0",
+            "lvlMax": 99,
+            "lvlNext": 2,
+            "nextUpgradeCosts": [
+              {
+                "1": 75,
+                "2": 90,
+                "3": 85,
+                "4": 0
+              },
+              {
+                "1": 125,
+                "2": 150,
+                "3": 140,
+                "4": 0
+              },
+              {
+                "1": 210,
+                "2": 250,
+                "3": 235,
+                "4": 0
+              },
+              {
+                "1": 350,
+                "2": 420,
+                "3": 395,
+                "4": 0
+              },
+              {
+                "1": 585,
+                "2": 700,
+                "3": 660,
+                "4": 0
+              },
+              {
+                "1": 975,
+                "2": 1170,
+                "3": 1105,
+                "4": 0
+              },
+              {
+                "1": 1625,
+                "2": 1950,
+                "3": 1845,
+                "4": 0
+              }
+            ],
+            "nextUpgradeTimes": [
+              20,
+              80,
+              270,
+              1080,
+              2160,
+              4320,
+              6480
+            ],
+            "sortOrder": 4,
+            "upgradeCosts": {
+              "1": 125,
+              "2": 150,
+              "3": 140,
+              "4": 0
+            },
+            "upgradeSupplyUsage": 0,
+            "upgradeSupplyUsageSums": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "upgradeTime": 80,
+            "villageId": "536133621"
+          },
+          "name": "Building:165468"
+        },
+        {
+          "data": {
+            "acceptance": 100,
+            "acceptanceProduction": 0.01666,
+            "allowTributeCollection": "1",
+            "availableControlPoints": "0",
+            "belongsToKing": "0",
+            "belongsToKingdom": 0,
+            "celebrationEnd": "0",
+            "celebrationType": "0",
+            "coordinates": {
+              "x": "-11",
+              "y": "-23"
+            },
+            "culturePointProduction": 35,
+            "culturePoints": 197.6889699073859,
+            "estimatedWarehouseLevel": 1,
+            "healingTentCapacity": "0",
+            "isActive": true,
+            "isMainVillage": true,
+            "isTown": false,
+            "name": "xereco",
+            "playerId": "2449",
+            "population": 36,
+            "production": {
+              "1": 54,
+              "2": 61,
+              "3": 54,
+              "4": 25
+            },
+            "protectionGranted": "0",
+            "realTributePercent": 0.2,
+            "storage": {
+              "1": 368.14611111112,
+              "2": 146.78861111111445,
+              "3": 197.94777777778,
+              "4": 802.3011111110744
+            },
+            "storageCapacity": {
+              "1": "1200",
+              "2": "1200",
+              "3": "1200",
+              "4": "1200"
+            },
+            "supplyBuildings": 36,
+            "supplyTroops": "0",
+            "treasureResourceBonus": "0",
+            "treasures": "0",
+            "treasuresUsable": "0",
+            "treasury": {
+              "1": "0",
+              "2": "0",
+              "3": "0",
+              "4": 0
+            },
+            "tribeId": "1",
+            "tributeCollectorPlayerId": 0,
+            "tributeProduction": 32,
+            "tributeProductionDetail": {
+              "1": 10,
+              "2": 12,
+              "3": 10,
+              "4": 0
+            },
+            "tributeProductionWithCrop": 37,
+            "tributeTime": "0",
+            "tributeTreasures": 1,
+            "tributes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "tributesCapacity": "1200",
+            "tributesDisabledReason": "",
+            "tributesRequiredToFetch": 240,
+            "type": "1",
+            "usedControlPoints": "0",
+            "villageId": "536133621"
+          },
+          "name": "Village:536133621"
+        },
+        {
+          "data": {
+            "cache": [
+              {
+                "data": {
+                  "buildingType": "4",
+                  "category": 3,
+                  "effect": [
+                    2,
+                    5,
+                    9,
+                    15,
+                    22,
+                    33,
+                    50
+                  ],
+                  "isMaxLvl": false,
+                  "locationId": "13",
+                  "lvl": "0",
+                  "lvlMax": 99,
+                  "lvlNext": 2,
+                  "nextUpgradeCosts": [
+                    {
+                      "1": 75,
+                      "2": 90,
+                      "3": 85,
+                      "4": 0
+                    },
+                    {
+                      "1": 125,
+                      "2": 150,
+                      "3": 140,
+                      "4": 0
+                    },
+                    {
+                      "1": 210,
+                      "2": 250,
+                      "3": 235,
+                      "4": 0
+                    },
+                    {
+                      "1": 350,
+                      "2": 420,
+                      "3": 395,
+                      "4": 0
+                    },
+                    {
+                      "1": 585,
+                      "2": 700,
+                      "3": 660,
+                      "4": 0
+                    },
+                    {
+                      "1": 975,
+                      "2": 1170,
+                      "3": 1105,
+                      "4": 0
+                    },
+                    {
+                      "1": 1625,
+                      "2": 1950,
+                      "3": 1845,
+                      "4": 0
+                    }
+                  ],
+                  "nextUpgradeTimes": [
+                    20,
+                    80,
+                    270,
+                    1080,
+                    2160,
+                    4320,
+                    6480
+                  ],
+                  "sortOrder": 4,
+                  "upgradeCosts": {
+                    "1": 125,
+                    "2": 150,
+                    "3": 140,
+                    "4": 0
+                  },
+                  "upgradeSupplyUsage": 0,
+                  "upgradeSupplyUsageSums": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "upgradeTime": 80,
+                  "villageId": "536133621"
+                },
+                "name": "Building:165468"
+              }
+            ],
+            "operation": 5
+          },
+          "name": "Collection:Building:536133621"
+        }
+      ],
+      "ignoreSerial": 4,
+      "response": [],
+      "serialNo": 3443,
+      "time": 1774408740004
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:resources/window:welcomeScreen",
+    "type": "xhr",
+    "url": "/api/?c=building&a=upgrade&p2449&t1774408739492"
+  },
+  {
+    "capturedAt": 1774408747171,
+    "method": "POST",
+    "query": {
+      "a": "getBuildingList",
+      "c": "building",
+      "p": "",
+      "t": ""
+    },
+    "requestBody": "{\"controller\":\"building\",\"action\":\"getBuildingList\",\"params\":{\"villageId\":536133621,\"locationId\":35},\"clientId\":\"69c35333d597e\",\"session\":\"b729f9707f9bae81dfce\"}",
+    "responseData": {
+      "response": {
+        "buildings": {
+          "buildable": [
+            {
+              "buildingType": 18,
+              "category": 1,
+              "isMaxLvl": false,
+              "locationId": 35,
+              "lvl": 0,
+              "lvlMax": 20,
+              "lvlNext": 1,
+              "nextUpgradeCosts": [
+                {
+                  "1": 180,
+                  "2": 130,
+                  "3": 150,
+                  "4": 80
+                },
+                {
+                  "1": 930,
+                  "2": 890,
+                  "3": 930,
+                  "4": 320
+                },
+                {
+                  "1": 1240,
+                  "2": 1185,
+                  "3": 1240,
+                  "4": 425
+                },
+                {
+                  "1": 1645,
+                  "2": 1575,
+                  "3": 1645,
+                  "4": 565
+                },
+                {
+                  "1": 2190,
+                  "2": 2095,
+                  "3": 2190,
+                  "4": 750
+                },
+                {
+                  "1": 2915,
+                  "2": 2790,
+                  "3": 2915,
+                  "4": 1000
+                },
+                {
+                  "1": 3875,
+                  "2": 3710,
+                  "3": 3875,
+                  "4": 1330
+                }
+              ],
+              "nextUpgradeTimes": [
+                30,
+                240,
+                505,
+                960,
+                2220,
+                5100,
+                7500
+              ],
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 1,
+                  "valid": true
+                }
+              ],
+              "sortOrder": 18,
+              "upgradeCosts": {
+                "1": 180,
+                "2": 130,
+                "3": 150,
+                "4": 80
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeSupplyUsageSums": [
+                0,
+                3,
+                5,
+                7,
+                9,
+                11,
+                13
+              ],
+              "upgradeTime": 30,
+              "villageId": 536133621
+            },
+            {
+              "buildingType": 45,
+              "category": 1,
+              "effect": [
+                0,
+                100,
+                200,
+                300,
+                400,
+                500,
+                600
+              ],
+              "isMaxLvl": false,
+              "locationId": 35,
+              "lvl": 0,
+              "lvlMax": 20,
+              "lvlNext": 1,
+              "nextUpgradeCosts": [
+                {
+                  "1": 720,
+                  "2": 685,
+                  "3": 645,
+                  "4": 250
+                },
+                {
+                  "1": 1815,
+                  "2": 1725,
+                  "3": 1625,
+                  "4": 625
+                },
+                {
+                  "1": 2285,
+                  "2": 2175,
+                  "3": 2050,
+                  "4": 785
+                },
+                {
+                  "1": 2880,
+                  "2": 2740,
+                  "3": 2580,
+                  "4": 990
+                },
+                {
+                  "1": 3630,
+                  "2": 3455,
+                  "3": 3250,
+                  "4": 1250
+                },
+                {
+                  "1": 4575,
+                  "2": 4350,
+                  "3": 4095,
+                  "4": 1570
+                },
+                {
+                  "1": 5760,
+                  "2": 5480,
+                  "3": 5160,
+                  "4": 1980
+                }
+              ],
+              "nextUpgradeTimes": [
+                1860,
+                2280,
+                2760,
+                3660,
+                6120,
+                11700,
+                16500
+              ],
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 3,
+                  "valid": true
+                }
+              ],
+              "sortOrder": 23,
+              "upgradeCosts": {
+                "1": 720,
+                "2": 685,
+                "3": 645,
+                "4": 250
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeSupplyUsageSums": [
+                0,
+                4,
+                6,
+                8,
+                10,
+                12,
+                15
+              ],
+              "upgradeTime": 1860,
+              "villageId": 536133621
+            }
+          ],
+          "notBuildable": [
+            {
+              "buildingType": 5,
+              "category": 3,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "SawMill",
+              "requiredBuildings": [
+                {
+                  "buildingType": 1,
+                  "currentLevel": "1",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 5,
+              "upgradeCosts": {
+                "1": 520,
+                "2": 380,
+                "3": 290,
+                "4": 90
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeTime": 430,
+              "villageType": 0
+            },
+            {
+              "buildingType": 6,
+              "category": 3,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "BrickYard",
+              "requiredBuildings": [
+                {
+                  "buildingType": 2,
+                  "currentLevel": "2",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 6,
+              "upgradeCosts": {
+                "1": 440,
+                "2": 480,
+                "3": 320,
+                "4": 50
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeTime": 430,
+              "villageType": 0
+            },
+            {
+              "buildingType": 7,
+              "category": 3,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "IronFoundry",
+              "requiredBuildings": [
+                {
+                  "buildingType": 3,
+                  "currentLevel": "1",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 7,
+              "upgradeCosts": {
+                "1": 200,
+                "2": 450,
+                "3": 510,
+                "4": 120
+              },
+              "upgradeSupplyUsage": 6,
+              "upgradeTime": 430,
+              "villageType": 0
+            },
+            {
+              "buildingType": 8,
+              "category": 3,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "GrainMill",
+              "requiredBuildings": [
+                {
+                  "buildingType": 4,
+                  "currentLevel": "1",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 8,
+              "upgradeCosts": {
+                "1": 500,
+                "2": 440,
+                "3": 380,
+                "4": 1240
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeTime": 430,
+              "villageType": 0
+            },
+            {
+              "buildingType": 9,
+              "category": 3,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Bakery",
+              "requiredBuildings": [
+                {
+                  "buildingType": 4,
+                  "currentLevel": "1",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                },
+                {
+                  "buildingType": 8,
+                  "currentLevel": 0,
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 9,
+              "upgradeCosts": {
+                "1": 1200,
+                "2": 1480,
+                "3": 870,
+                "4": 1600
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeTime": 690,
+              "villageType": 0
+            },
+            {
+              "buildingType": 13,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Smithy",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 3,
+                  "valid": true
+                },
+                {
+                  "buildingType": 22,
+                  "currentLevel": 0,
+                  "requiredLevel": 1,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 13,
+              "upgradeCosts": {
+                "1": 180,
+                "2": 250,
+                "3": 500,
+                "4": 160
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeTime": 35,
+              "villageType": 0
+            },
+            {
+              "buildingType": 14,
+              "category": 2,
+              "descriptionParam": 20,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "TournamentSquare",
+              "requiredBuildings": [
+                {
+                  "buildingType": 16,
+                  "currentLevel": "1",
+                  "requiredLevel": 15,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 14,
+              "upgradeCosts": {
+                "1": 1750,
+                "2": 2250,
+                "3": 1530,
+                "4": 240
+              },
+              "upgradeSupplyUsage": 1,
+              "upgradeTime": 340,
+              "villageType": 0
+            },
+            {
+              "buildingType": 20,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Stable",
+              "requiredBuildings": [
+                {
+                  "buildingType": 13,
+                  "currentLevel": 0,
+                  "requiredLevel": 3,
+                  "valid": false
+                },
+                {
+                  "buildingType": 22,
+                  "currentLevel": 0,
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 20,
+              "upgradeCosts": {
+                "1": 260,
+                "2": 140,
+                "3": 220,
+                "4": 100
+              },
+              "upgradeSupplyUsage": 5,
+              "upgradeTime": 35,
+              "villageType": 0
+            },
+            {
+              "buildingType": 21,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Workshop",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                },
+                {
+                  "buildingType": 22,
+                  "currentLevel": 0,
+                  "requiredLevel": 10,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 21,
+              "upgradeCosts": {
+                "1": 460,
+                "2": 510,
+                "3": 600,
+                "4": 320
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeTime": 580,
+              "villageType": 0
+            },
+            {
+              "buildingType": 22,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Academy",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 3,
+                  "valid": true
+                },
+                {
+                  "buildingType": 19,
+                  "currentLevel": "1",
+                  "requiredLevel": 3,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 22,
+              "upgradeCosts": {
+                "1": 220,
+                "2": 160,
+                "3": 90,
+                "4": 40
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeTime": 30,
+              "villageType": 0
+            },
+            {
+              "buildingType": 24,
+              "category": 1,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "TownHall",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 22,
+                  "currentLevel": 0,
+                  "requiredLevel": 10,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 24,
+              "upgradeCosts": {
+                "1": 1250,
+                "2": 1110,
+                "3": 1260,
+                "4": 600
+              },
+              "upgradeSupplyUsage": 4,
+              "upgradeTime": 595,
+              "villageType": 0
+            },
+            {
+              "buildingType": 25,
+              "category": 1,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Residence",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 25,
+              "upgradeCosts": {
+                "1": 580,
+                "2": 460,
+                "3": 350,
+                "4": 180
+              },
+              "upgradeSupplyUsage": 1,
+              "upgradeTime": 1200,
+              "villageType": 0
+            },
+            {
+              "buildingType": 26,
+              "category": 1,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "Palace",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                },
+                {
+                  "buildingType": 18,
+                  "currentLevel": 0,
+                  "requiredLevel": 1,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 26,
+              "upgradeCosts": {
+                "1": 550,
+                "2": 800,
+                "3": 750,
+                "4": 250
+              },
+              "upgradeSupplyUsage": 1,
+              "upgradeTime": 3240,
+              "villageType": 0
+            },
+            {
+              "buildingType": 28,
+              "category": 1,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "TradeOffice",
+              "requiredBuildings": [
+                {
+                  "buildingType": 17,
+                  "currentLevel": "1",
+                  "requiredLevel": 20,
+                  "valid": false
+                },
+                {
+                  "buildingType": 20,
+                  "currentLevel": 0,
+                  "requiredLevel": 10,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 28,
+              "upgradeCosts": {
+                "1": 1400,
+                "2": 1330,
+                "3": 1200,
+                "4": 400
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeTime": 330,
+              "villageType": 0
+            },
+            {
+              "buildingType": 34,
+              "category": 1,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "StoneMason",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 5,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 34,
+              "upgradeCosts": {
+                "1": 155,
+                "2": 130,
+                "3": 125,
+                "4": 70
+              },
+              "upgradeSupplyUsage": 2,
+              "upgradeTime": 30,
+              "villageType": 0
+            },
+            {
+              "buildingType": 41,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "DrinkingTrough",
+              "requiredBuildings": [
+                {
+                  "buildingType": 16,
+                  "currentLevel": "1",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 20,
+                  "currentLevel": 0,
+                  "requiredLevel": 20,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 41,
+              "upgradeCosts": {
+                "1": 780,
+                "2": 420,
+                "3": 660,
+                "4": 540
+              },
+              "upgradeSupplyUsage": 5,
+              "upgradeTime": 585,
+              "villageType": 0
+            },
+            {
+              "buildingType": 46,
+              "category": 2,
+              "error": "none",
+              "locationToBuild": 35,
+              "name": "HealingTent",
+              "requiredBuildings": [
+                {
+                  "buildingType": 15,
+                  "currentLevel": "4",
+                  "requiredLevel": 10,
+                  "valid": false
+                },
+                {
+                  "buildingType": 22,
+                  "currentLevel": 0,
+                  "requiredLevel": 15,
+                  "valid": false
+                }
+              ],
+              "sortOrder": 28,
+              "upgradeCosts": {
+                "1": 900,
+                "2": 800,
+                "3": 750,
+                "4": 650
+              },
+              "upgradeSupplyUsage": 3,
+              "upgradeTime": 585,
+              "villageType": 0
+            }
+          ]
+        }
+      },
+      "serialNo": 3444,
+      "time": 1774408747665
+    },
+    "status": 200,
+    "tabId": 1036451580,
+    "tabUrl": "https://com5.kingdoms.com/#/page:village/window:welcomeScreen:building/location:35",
+    "type": "xhr",
+    "url": "/api/?c=building&a=getBuildingList&p2449&t1774408747167"
+  }
+]
